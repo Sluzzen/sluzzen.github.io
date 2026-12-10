@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guía de instalación de Doraland: Java 21, launcher y primer inicio</title>
+  <meta name="description" content="Guía completa para instalar Doraland: requisitos, instalación de Java 21, descarga del launcher, inicio de sesión y solución de problemas comunes." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="assets/pages.css" />
+  <meta name="google-adsense-account" content="ca-pub-3117274501191063" />
+</head>
+<body>
+  <div class="wrap">
+    <nav class="site-nav">
+      <a class="brand" href="index.html">Doraland</a>
+      <a href="sobre-doraland.html">Sobre Doraland</a>
+      <a class="active" href="guia-instalacion.html">Guía de instalación</a>
+      <a href="guia-rendimiento.html">Rendimiento y FPS</a>
+      <a href="normas-servidor.html">Normas</a>
+      <a href="privacy.html">Privacidad</a>
+      <a href="terms.html">Términos</a>
+    </nav>
+
+    <article class="card">
+      <h1>Guía de instalación de Doraland paso a paso</h1>
+      <p class="updated">Última actualización: Diciembre 2026</p>
+
+      <p>
+        Esta guía te lleva desde cero hasta tu primera conexión al servidor. Está pensada para jugadores que nunca han
+        usado un modpack, pero también puede servir como referencia si te encuentras con algún error durante el
+        proceso.
+      </p>
+
+      <h2>1. Requisitos del equipo</h2>
+      <ul>
+        <li><strong>Sistema operativo:</strong> Windows 10 u 11 de 64 bits.</li>
+        <li><strong>Memoria RAM:</strong> mínimo 8 GB en el equipo. El juego se configura normalmente con entre 4 y 6
+          GB asignados.</li>
+        <li><strong>Espacio en disco:</strong> al menos 5 GB libres para el juego, los mods y las copias de
+          seguridad.</li>
+        <li><strong>Gráficos:</strong> una tarjeta compatible con OpenGL 4.5. Para usar shaders se recomienda una
+          GPU dedicada.</li>
+        <li><strong>Conexión:</strong> estable, sobre todo en la primera ejecución, cuando se descargan los mods.</li>
+      </ul>
+
+      <h2>2. Instalar Java 21</h2>
+      <p>
+        Minecraft 1.21.1 requiere Java 21. El launcher intenta localizar una instalación válida, pero tener Java
+        instalado de antemano evita muchos errores. Puedes descargar una distribución gratuita como Eclipse Temurin
+        desde <a href="https://adoptium.net/temurin/releases/?version=21" target="_blank" rel="noopener">adoptium.net</a>.
+        Elige la versión 21, el sistema Windows, la arquitectura x64 y el instalador <code>.msi</code>. Durante la
+        instalación, activa la opción que añade Java a la variable de entorno <code>PATH</code>.
+      </p>
+
+      <h2>3. Descargar e instalar el launcher</h2>
+      <p>
+        Descarga el instalador oficial desde la <a href="index.html#launcher">sección Launcher de la página
+        principal</a>. Ejecútalo y sigue el asistente. Windows puede mostrar un aviso de SmartScreen porque el
+        programa es nuevo y no tiene una firma comercial; en ese caso, pulsa «Más información» y después «Ejecutar de
+        todas formas». Descarga siempre el instalador desde esta web para asegurarte de que es el oficial.
+      </p>
+
+      <h2>4. Iniciar sesión</h2>
+      <p>
+        Al abrir el launcher puedes elegir entre dos modos. Con una <strong>cuenta de Microsoft</strong> se usa el
+        inicio de sesión oficial, que se realiza en el sitio de Microsoft y no en esta web. Con el modo de
+        <strong>nombre de usuario</strong> introduces un nickname y puedes entrar sin cuenta oficial. En ningún caso
+        te pediremos tu contraseña de Microsoft fuera del flujo oficial.
+      </p>
+
+      <h2>5. Primera ejecución</h2>
+      <p>
+        Pulsa «Jugar». La primera vez, el launcher descargará el juego, las bibliotecas y los mods del servidor. Este
+        paso puede tardar varios minutos según tu conexión. Las siguientes veces solo se descargarán los archivos que
+        hayan cambiado. Cuando termine, el juego se abrirá y podrás conectarte al servidor desde la lista de
+        multijugador.
+      </p>
+
+      <h2>Problemas frecuentes y soluciones</h2>
+      <h3>El juego se cierra al abrirse</h3>
+      <p>
+        Suele deberse a Java incorrecto, poca memoria o un archivo dañado. Comprueba que usas Java 21, que no asignas
+        más RAM de la que tu equipo puede ofrecer y ejecuta la opción «Reparar instalación» en los ajustes del
+        launcher. Esa opción restablece los archivos oficiales sin borrar tus mundos ni tus controles.
+      </p>
+      <h3>Error por un mod incompatible</h3>
+      <p>
+        Si has añadido mods por tu cuenta, pueden entrar en conflicto con el modpack. Retíralos de la carpeta de mods
+        o utiliza la reparación del launcher. Los mods que se eliminan de la lista oficial se borran automáticamente
+        en la siguiente sincronización.
+      </p>
+      <h3>La descarga se detiene o falla</h3>
+      <p>
+        Revisa tu conexión, desactiva temporalmente VPN o proxies y comprueba que el antivirus no esté bloqueando el
+        launcher. Después, vuelve a pulsar «Jugar»: la descarga se reanuda desde donde quedó.
+      </p>
+
+      <div class="cta">
+        <p style="margin:0;">
+          Si el problema continúa, puedes pedir ayuda al equipo en el Discord oficial. Para mejorar el rendimiento
+          del juego, consulta la <a href="guia-rendimiento.html">guía de rendimiento y FPS</a>.
+        </p>
+      </div>
+    </article>
+
+    <footer>
+      <a href="index.html">Inicio</a> · <a href="privacy.html">Política de Privacidad</a> ·
+      <a href="terms.html">Términos de Uso</a>
+      <p style="margin-top:8px;">Desarrollado por SLuzzen · Doraland no está afiliado a Mojang ni a Microsoft.</p>
+    </footer>
+  </div>
+</body>
+</html>

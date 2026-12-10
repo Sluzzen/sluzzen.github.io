@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /ads.html
+
+Sitemap: https://sluzzen.github.io/sitemap.xml
